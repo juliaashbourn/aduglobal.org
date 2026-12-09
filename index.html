@@ -1,128 +1,345 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADU GLOBAL LLC | Global Ventures & Strategic Trade Advisory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa; /* Silk Platinum White */
+            color: #0d0f12; /* Obsidian Ink */
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-editorial {
+            font-family: 'Instrument Serif', serif;
+        }
+        
+        /* 2026 Sovereign Crimson & Platinum Palette */
+        .text-crimson { color: #be123c; }
+        .bg-crimson { background-color: #be123c; }
+        .border-crimson { border-color: #be123c; }
+
+        /* Subtle Architectural Line Grid */
+        .sovereign-grid {
+            background-image: linear-gradient(to right, rgba(13, 15, 18, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(13, 15, 18, 0.03) 1px, transparent 1px);
+            background-size: 64px 64px;
+        }
+
+        /* Floating Capsule Header */
+        .floating-dock {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(13, 15, 18, 0.08);
+            box-shadow: 0 12px 32px -8px rgba(13, 15, 18, 0.08);
+        }
+
+        /* Executive Image Frame */
+        .exec-frame {
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(13, 15, 18, 0.08);
+            background-color: #ffffff;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
+        }
+        .exec-frame:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 28px 56px -12px rgba(190, 18, 60, 0.12);
+        }
+
+        /* Smooth Scroll Reveal */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased overflow-x-hidden sovereign-grid">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <!-- NEW 2026 ENTÊTE: Floating Centered Glass Capsule -->
+    <div class="fixed top-5 left-0 right-0 z-50 px-4 flex justify-center pointer-events-none">
+        <header class="floating-dock pointer-events-auto rounded-full px-6 py-3 flex items-center justify-between gap-8 md:gap-14 max-w-5xl w-full">
+            <a href="#" class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson"></span>
+                <span class="font-bold text-sm tracking-widest uppercase text-zinc-950">ADU GLOBAL</span>
+            </a>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+            <nav class="hidden md:flex items-center gap-8 text-xs font-medium text-zinc-600">
+                <a href="#global-mandate" class="hover:text-crimson transition-colors">Global Mandate</a>
+                <a href="#strategic-pillars" class="hover:text-crimson transition-colors">Strategic Pillars</a>
+                <a href="#atlanta-hq" class="hover:text-crimson transition-colors">Atlanta Hub</a>
+                <a href="#governance" class="hover:text-crimson transition-colors">Governance</a>
+            </nav>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
-
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
-
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
+            <a href="tel:15513918525" class="bg-zinc-950 hover:bg-crimson text-white text-xs font-semibold px-5 py-2 rounded-full transition-colors duration-300">
+                Executive Desk
+            </a>
+        </header>
     </div>
-  </section>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
+    <!-- SECTION 1: HERO EXPOSITION (Sovereign Editorial Scale) -->
+    <main class="min-h-screen flex flex-col justify-center pt-32 pb-20 px-6 md:px-14">
+        <div class="max-w-7xl mx-auto w-full space-y-14">
+            
+            <div class="grid lg:grid-cols-12 gap-10 items-end">
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-crimson/5 border border-crimson/20 text-crimson text-[11px] font-semibold tracking-wider uppercase">
+                        Private Independent Enterprise // Atlanta, GA
+                    </div>
+                    <h1 class="text-5xl md:text-7xl lg:text-[84px] font-editorial text-zinc-950 leading-[0.95] tracking-tight">
+                        Architecting <span class="italic text-crimson">Cross-Border</span> Commerce & Strategic Ventures.
+                    </h1>
+                </div>
 
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+                <div class="lg:col-span-4 space-y-6 pb-2">
+                    <p class="text-zinc-600 text-sm md:text-base font-normal leading-relaxed">
+                        Headquartered on Peachtree Road in Atlanta, ADU Global LLC bridges international supply networks, capital allocation strategies, and multi-sector enterprise operations.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <a href="#strategic-pillars" class="bg-crimson text-white text-xs font-semibold uppercase tracking-widest px-7 py-4 rounded-full hover:bg-zinc-950 transition-colors">
+                            Explore Operations
+                        </a>
+                        <a href="#executive-contact" class="text-xs font-bold uppercase tracking-widest text-zinc-900 hover:text-crimson transition-colors">
+                            Inquire &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
 
+            <!-- Wide Panoramic Architectural Hero Image -->
+            <div class="exec-frame p-2.5 shadow-xl">
+                <div class="h-[420px] md:h-[620px] rounded-2xl overflow-hidden relative">
+                    <!-- PHOTO 1: Modern Financial District Skyline / Corporate Headquarters -->
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80" class="w-full h-full object-cover" alt="ADU Global LLC Corporate Architecture">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/75 via-zinc-950/10 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
+                        <div>
+                            <span class="text-rose-400 font-mono text-[10px] uppercase tracking-widest block mb-1">D&B BUSINESS DIRECTORY VERIFIED</span>
+                            <p class="font-editorial text-2xl md:text-3xl">2870 Peachtree Rd NW, Suite NW915, Atlanta</p>
+                        </div>
+                        <span class="bg-white/15 backdrop-blur-md border border-white/25 px-4 py-2 rounded-full text-xs font-medium">
+                            SIC 9999 // Independent Entity
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- SECTION 2: KEY METRICS STRIP -->
+    <section id="global-mandate" class="bg-zinc-950 text-white py-16 px-6 md:px-14 border-y border-zinc-800">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-10">
+            <div class="space-y-1">
+                <span class="text-rose-400 font-mono text-[10px] uppercase tracking-widest">Jurisdiction</span>
+                <p class="font-editorial text-3xl text-white">Georgia, USA</p>
+            </div>
+            <div class="space-y-1">
+                <span class="text-rose-400 font-mono text-[10px] uppercase tracking-widest">Corporate Structure</span>
+                <p class="font-editorial text-3xl text-white">Private Independent</p>
+            </div>
+            <div class="space-y-1">
+                <span class="text-rose-400 font-mono text-[10px] uppercase tracking-widest">Operational Reach</span>
+                <p class="font-editorial text-3xl text-white">Multi-Sector Global</p>
+            </div>
+            <div class="space-y-1">
+                <span class="text-rose-400 font-mono text-[10px] uppercase tracking-widest">Directory Status</span>
+                <p class="font-editorial text-3xl text-white">Active Registry</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: DEEP SCROLLING STRATEGIC PILLARS -->
+    <section id="strategic-pillars" class="py-32 px-6 md:px-14 max-w-7xl mx-auto space-y-40">
+        
+        <div class="max-w-3xl space-y-4 reveal-item">
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">Core Operational Divisions</span>
+            <h2 class="text-4xl md:text-6xl font-editorial text-zinc-950 leading-tight">
+                Structured for agility across <span class="italic">international</span> commercial corridors.
+            </h2>
+        </div>
+
+        <!-- Pillar 1 -->
+        <div class="grid lg:grid-cols-12 gap-12 items-center reveal-item">
+            <div class="lg:col-span-6 exec-frame p-2.5">
+                <div class="h-[380px] md:h-[480px] rounded-2xl overflow-hidden">
+                    <!-- PHOTO 2: Global Maritime & Intermodal Trade Logistics -->
+                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Global Trade & Supply Chain Operations">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:pl-10 space-y-6">
+                <span class="text-xs font-mono uppercase tracking-widest text-crimson font-semibold">Pillar I // International Commerce</span>
+                <h3 class="text-3xl md:text-5xl font-editorial text-zinc-950">
+                    Global Trade & Commodity Sourcing
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Facilitating high-volume procurement, cross-border distribution agreements, and verified vendor networks. ADU Global LLC aligns international manufacturers with North American commercial demand.
+                </p>
+                <div class="pt-2 border-t border-zinc-200 grid grid-cols-2 gap-4 text-xs font-medium text-zinc-800">
+                    <div>&bull; Cross-Border Fulfillment</div>
+                    <div>&bull; Vendor Compliance Auditing</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="grid lg:grid-cols-12 gap-12 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 exec-frame p-2.5">
+                <div class="h-[380px] md:h-[480px] rounded-2xl overflow-hidden">
+                    <!-- PHOTO 3: Executive Strategy & Corporate Advisory Boardroom -->
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Executive Advisory and Venture Strategy">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:order-1 lg:pr-10 space-y-6">
+                <span class="text-xs font-mono uppercase tracking-widest text-crimson font-semibold">Pillar II // Venture Development</span>
+                <h3 class="text-3xl md:text-5xl font-editorial text-zinc-950">
+                    Strategic Ventures & Market Expansion
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Deploying capital and operational frameworks into emerging commercial sectors. We structure scalable partnerships, market-entry roadmaps, and resilient corporate infrastructure.
+                </p>
+                <div class="pt-2 border-t border-zinc-200 grid grid-cols-2 gap-4 text-xs font-medium text-zinc-800">
+                    <div>&bull; Enterprise Structuring</div>
+                    <div>&bull; Strategic Capital Allocation</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="grid lg:grid-cols-12 gap-12 items-center reveal-item">
+            <div class="lg:col-span-6 exec-frame p-2.5">
+                <div class="h-[380px] md:h-[480px] rounded-2xl overflow-hidden">
+                    <!-- PHOTO 4: Modern Glass Architecture & Financial District -->
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Corporate Governance and Risk Management">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:pl-10 space-y-6">
+                <span class="text-xs font-mono uppercase tracking-widest text-crimson font-semibold">Pillar III // Operational Advisory</span>
+                <h3 class="text-3xl md:text-5xl font-editorial text-zinc-950">
+                    Supply Chain Intelligence & Governance
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Optimizing end-to-end operational workflows through data-backed risk evaluation, regulatory alignment, and disciplined corporate governance across domestic and international hubs.
+                </p>
+                <div class="pt-2 border-t border-zinc-200 grid grid-cols-2 gap-4 text-xs font-medium text-zinc-800">
+                    <div>&bull; Risk Mitigation Frameworks</div>
+                    <div>&bull; Multi-Region Coordination</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 4: ATLANTA PEACHTREE HUB SPOTLIGHT -->
+    <section id="atlanta-hq" class="py-24 px-6 md:px-14 bg-white border-y border-zinc-200">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center reveal-item">
+            <div class="lg:col-span-7 space-y-5">
+                <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">Registered Principal Office</span>
+                <h2 class="text-3xl md:text-5xl font-editorial text-zinc-950">
+                    Positioned in the Financial Heart of Buckhead, Atlanta.
+                </h2>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed max-w-2xl">
+                    Located on Atlanta's iconic Peachtree corridor, ADU Global LLC maintains direct connectivity to major Southeastern logistics gateways, financial institutions, and global trade partners.
+                </p>
+            </div>
+            <div class="lg:col-span-5 bg-[#f8f9fa] p-8 rounded-3xl border border-zinc-200 space-y-4">
+                <div class="flex items-center justify-between border-b border-zinc-200 pb-3">
+                    <span class="text-[11px] font-mono uppercase tracking-widest text-zinc-500">Corporate Seat</span>
+                    <span class="text-xs font-bold text-crimson">GA // UNITED STATES</span>
+                </div>
+                <p class="font-editorial text-2xl text-zinc-950 leading-snug">
+                    ADU GLOBAL LLC<br>
+                    2870 Peachtree Rd NW, NW915<br>
+                    Atlanta, GA 30305-2918
+                </p>
+                <p class="text-xs text-zinc-500 font-mono">D&B Business Directory Verified Entity</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: GOVERNANCE & COMPLIANCE MATRIX -->
+    <section id="governance" class="py-28 px-6 md:px-14 max-w-7xl mx-auto reveal-item">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-3xl bg-white border border-zinc-200 space-y-4">
+                <span class="text-crimson font-mono text-xs font-bold uppercase">Standard I</span>
+                <h3 class="font-editorial text-3xl text-zinc-950">Transparent Execution</h3>
+                <p class="text-zinc-600 text-sm leading-relaxed">
+                    Every commercial agreement and cross-border transaction adheres to strict documentation and verifiable chain-of-custody standards.
+                </p>
+            </div>
+            <div class="p-8 rounded-3xl bg-zinc-950 text-white space-y-4 shadow-xl">
+                <span class="text-rose-400 font-mono text-xs font-bold uppercase">Standard II</span>
+                <h3 class="font-editorial text-3xl">Global Agility</h3>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    Structured as a nimble private independent enterprise capable of rapid capital deployment and adaptive market positioning.
+                </p>
+            </div>
+            <div class="p-8 rounded-3xl bg-white border border-zinc-200 space-y-4">
+                <span class="text-crimson font-mono text-xs font-bold uppercase">Standard III</span>
+                <h3 class="font-editorial text-3xl text-zinc-950">Enduring Partnerships</h3>
+                <p class="text-zinc-600 text-sm leading-relaxed">
+                    Building long-term institutional relationships with suppliers, logistics operators, and corporate stakeholders worldwide.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW 2026 PIED DE PAGE: Sovereign Architectural Split Footer -->
+    <footer id="executive-contact" class="bg-zinc-950 text-white pt-24 pb-12 border-t-4 border-crimson">
+        <div class="max-w-7xl mx-auto px-6 md:px-14 grid lg:grid-cols-12 gap-14 pb-16 border-b border-white/10">
+            
+            <div class="lg:col-span-7 space-y-6">
+                <span class="text-rose-400 font-mono text-xs uppercase tracking-widest block">Direct Executive Channel</span>
+                <h3 class="text-4xl md:text-6xl font-editorial text-white leading-none">
+                    Initiate a <span class="italic text-rose-400">Global</span> Conversation.
+                </h3>
+                <p class="text-zinc-400 text-sm max-w-md leading-relaxed">
+                    Connect with our Atlanta office for trade partnerships, venture inquiries, and corporate correspondence.
+                </p>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col justify-between space-y-8 lg:text-right">
+                <div>
+                    <span class="text-zinc-500 font-mono text-[10px] uppercase tracking-widest block mb-1">Direct Telephone</span>
+                    <a href="tel:15513918525" class="text-2xl md:text-4xl font-bold tracking-tight text-white hover:text-rose-400 transition-colors">
+                        +1 (551) 391-8525
+                    </a>
+                </div>
+
+                <div>
+                    <span class="text-zinc-500 font-mono text-[10px] uppercase tracking-widest block mb-1">Official Support Desk</span>
+                    <a href="mailto:support@aduglobal.org" class="text-xl md:text-3xl font-editorial text-rose-400 hover:text-white transition-colors break-all underline decoration-crimson underline-offset-4">
+                        support@aduglobal.org
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 md:px-14 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-zinc-500">
+            <p>&copy; 2026 ADU GLOBAL LLC. All Rights Reserved.</p>
+            <p class="font-mono text-[11px]">2870 Peachtree Rd NW NW915, Atlanta, GA 30305-2918</p>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Observer -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
